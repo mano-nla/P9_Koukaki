@@ -52,11 +52,20 @@
         opacity: 0;
     }
     to {
-        transform : translateY (0);
+        transform : translateY(0);
         opacity: 1;
     }
 }
 
+.title-origin {
+    opacity: 0;
+    display: inline-block;
+
+}
 .title--animation {
-    animation : titleAnimation 400ms 1.2s ease-in-out forwards;
+    animation : titleAnimation 800ms 100ms ease-in-out forwards;
+}
+
+.delay {
+    animation-delay : 500ms;
 }
