@@ -1,0 +1,52 @@
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate(0, 100px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+}
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translate(0, -100px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+}
+.section--fade-in-up {
+  animation: fadeInUp 1s ease-in-out forwards;
+}
+.section--fade-in-down {
+  animation: fadeInDown 1s ease-in-out forwards;
+}
+
+@keyframes rotateFlowers {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.story__article::after, h2::after, #studio h2::before, ul::after, footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-footer.section--fade-in-up::before {
+  animation: rotateFlowers 25s linear infinite;
+}
+
+@keyframes titleAnimation {
+  from {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY 0;
+    opacity: 1;
+  }
+}
+.title--animation {
+  animation: titleAnimation 400ms 1.2s ease-in-out forwards;
+}/*# sourceMappingURL=animation.css.map */
