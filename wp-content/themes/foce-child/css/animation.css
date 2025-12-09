@@ -58,4 +58,19 @@
 
 .delay {
   animation-delay: 300ms;
+}
+
+@keyframes logoFloat {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+.banner-logo img {
+  animation: logoFloat 4s ease-in-out infinite;
 }/*# sourceMappingURL=animation.css.map */

@@ -60,12 +60,29 @@
 .title-origin {
     opacity: 0;
     display: inline-block;
-
 }
+
 .title--animation {
     animation : titleAnimation 800ms 100ms ease-in-out forwards;
 }
 
 .delay {
     animation-delay : 300ms;
+}
+
+//flottement du titre de la page dans le header //
+@keyframes logoFloat {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-30px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.banner-logo img {
+    animation : logoFloat 4s ease-in-out infinite;
 }

@@ -18,6 +18,29 @@
   text-shadow: 0px 4px 1px rgba(0, 0, 0, 0.2509803922);
 }
 
+.banner-video {
+  z-index: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.banner-logo {
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  top: 50px;
+}
+
+.banner-logo img {
+  width: 100%;
+}
+
 @media (max-width: 768px) {
   .section_oscar {
     display: flex;
@@ -30,6 +53,12 @@
     font-size: 24px;
     text-align: center;
   }
+  .banner-video {
+    display: none;
+  }
+  .banner-logo img {
+    width: 80%;
+  }
 }
 @media (max-width: 480px) {
   .section_oscar {
@@ -39,5 +68,8 @@
     width: 80%;
     margin-top: 20px;
     font-size: 20px;
+  }
+  .banner-video {
+    display: none;
   }
 }/*# sourceMappingURL=theme.css.map */

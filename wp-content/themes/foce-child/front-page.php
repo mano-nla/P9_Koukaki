@@ -5,7 +5,10 @@ get_header();
 
     <main id="primary" class="site-main">
         <section class="banner section--fade-in-down">
-            <img class="section--fade-in-up" src="<?php echo get_template_directory_uri() . '/assets/images/logo.png'; ?> " alt="logo Fleurs d'oranger & chats errants">
+            <video class="banner-video" src="<?php echo get_stylesheet_directory_uri() . '/assets/header_video.mp4'; ?>" autoplay muted loop></video>
+                <div class="banner-logo">
+                    <img class="section--fade-in-up" src="<?php echo get_template_directory_uri() . '/assets/images/logo.png'; ?> " alt="logo Fleurs d'oranger & chats errants">
+                </div>
         </section>
         <section id="#story" class="story section--fade-in-up">
             <h2>
