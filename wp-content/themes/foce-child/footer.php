@@ -10,7 +10,7 @@
  */
 
 ?>
-
+        <?php get_template_part( 'end-section' ); ?>
 	<footer id="colophon" class="site-footer section--fade-in-up">
         <ul>
             <li><a href="#">Mentions Légales</a></li>
