@@ -77,5 +77,7 @@ get_header();
             </div>
             </section>
     </main><!-- #main -->
+    <?php get_template_part( 'end-section' ); ?>
+
 <?php
 get_footer();

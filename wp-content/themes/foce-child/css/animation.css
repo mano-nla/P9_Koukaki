@@ -33,7 +33,7 @@
     transform: rotate(360deg);
   }
 }
-.story__article::after, h2::after, #studio h2::before, ul::after, footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-footer.section--fade-in-up::before {
+.story__article::after, h2::after, #studio h2::before, ul::after, .section_oscar--flower1, .section_oscar--flower2 {
   animation: rotateFlowers 25s linear infinite;
 }
 

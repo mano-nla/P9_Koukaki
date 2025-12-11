@@ -35,12 +35,33 @@
     z-index: 1;
     display: flex;
     justify-content: center;   
-    position : sticky;
+    position: sticky;
     top: 50px;
 }
 
 .banner-logo img {
     width: 100%;
+}
+
+// modification des fleurs dans le footer //
+
+footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-footer.section--fade-in-up::before {
+    display : none;
+}
+
+.section_oscar {
+    &--flower1 {
+        content: url('../assets/orchid.png');
+        position : absolute;
+        left: 1400px;
+        top: 3350px;
+    }
+    &--flower2 {
+        content: url('../assets/Sunflower.png');
+        position: absolute;
+        left: 150px;
+        top: 3400px;
+}
 }
 
 //adaptation mobile et tablette //

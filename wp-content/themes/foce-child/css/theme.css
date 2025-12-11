@@ -41,6 +41,23 @@
   width: 100%;
 }
 
+footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-footer.section--fade-in-up::before {
+  display: none;
+}
+
+.section_oscar--flower1 {
+  content: url("../assets/orchid.png");
+  position: absolute;
+  left: 1400px;
+  top: 3350px;
+}
+.section_oscar--flower2 {
+  content: url("../assets/Sunflower.png");
+  position: absolute;
+  left: 150px;
+  top: 3400px;
+}
+
 @media (max-width: 768px) {
   .section_oscar {
     display: flex;
