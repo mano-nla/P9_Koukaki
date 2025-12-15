@@ -61,10 +61,7 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
 .swiper {
   width: 100%;
   height: 500px;
-  overflow: visible;
-  margin-top: 120px;
 }
-
 .swiper-slide {
   width: 440px !important;
   height: auto;
@@ -72,11 +69,25 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   justify-content: center;
   align-items: center;
 }
-
 .swiper-slide img {
   width: 100%;
-  height: auto;
-  display: block;
+}
+
+.story #place {
+  background-image: url("../assets/Studio_Koukaki-image_place.png");
+}
+
+.place-big-cloud {
+  position: absolute;
+  right: 93px;
+  top: 1420px;
+  filter: blur(15px);
+}
+.place-little-cloud {
+  position: absolute;
+  right: 505px;
+  top: 1600px;
+  filter: blur(15px);
 }
 
 @media (max-width: 768px) {

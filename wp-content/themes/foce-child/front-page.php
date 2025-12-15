@@ -42,8 +42,9 @@ get_header();
                         <div class="title-origin">Le Lieu</div>
                     </h3>
                     <p class="section--fade-in-down"><?php echo get_theme_mod('place'); ?></p>
+                    <img class="place-big-cloud" src="<?php echo get_stylesheet_directory_uri() . '/assets/big_cloud.png'; ?> " alt="gros nuage">
+                    <img class="place-little-cloud" src="<?php echo get_stylesheet_directory_uri() . '/assets/little_cloud.png'; ?> " alt="petit nuage">
                 </div>
-
             </article>
         </section>
 

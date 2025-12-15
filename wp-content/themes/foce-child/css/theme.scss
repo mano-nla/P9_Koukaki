@@ -70,11 +70,38 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
     height: 500px;
 
     &-slide {
+        width: 440px !important; 
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    &-slide img {
         width: 100%;
     }
+
 }
 
+// préparation animation de la section Lieu //
 
+.story #place {
+    background-image: url('../assets/Studio_Koukaki-image_place.png');
+}
+
+.place {
+    &-big-cloud {
+        position: absolute;
+        right: 93px;
+        top: 1420px;
+        filter: blur(15px);
+    }
+    &-little-cloud {
+        position: absolute;
+        right: 505px;
+        top: 1600px;
+        filter: blur(15px);
+    }
+}
 
 //adaptation mobile et tablette //
 @media (max-width: 768px) {
