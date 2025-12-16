@@ -33,7 +33,7 @@
     transform: rotate(360deg);
   }
 }
-.story__article::after, h2::after, #studio h2::before, ul::after, .section_oscar--flower1, .section_oscar--flower2 {
+.story__article::after, h2::after, #studio h2::before, ul::after, .section_oscar--flower1, .section_oscar--flower2, .menu_flower--rotate {
   animation: rotateFlowers 25s linear infinite;
 }
 
@@ -71,6 +71,6 @@
     transform: translateY(0px);
   }
 }
-.banner-logo img {
+.banner-logo img, .menu_element--float {
   animation: logoFloat 4s ease-in-out infinite;
 }/*# sourceMappingURL=animation.css.map */

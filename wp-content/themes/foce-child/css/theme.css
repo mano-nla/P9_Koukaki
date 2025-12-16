@@ -1,3 +1,4 @@
+@charset "UTF-8";
 .section_oscar {
   margin-top: 100px;
   display: flex;
@@ -90,6 +91,183 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   filter: blur(15px);
 }
 
+/****** mise en page de la nav bar ******/
+.site-header {
+  position: sticky;
+  top: 30px;
+  z-index: 9999;
+}
+
+.topnav {
+  background-color: #FFD5A2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.topnav_link {
+  color: #000000;
+  font-weight: 600;
+  font-size: 21.5px;
+  text-decoration: none;
+  margin-left: 35%;
+}
+
+.topnav_link:hover {
+  color: #000000;
+}
+
+/****** mise en page du bouton burger ******/
+#topnav_hamburger_icon {
+  display: block;
+  position: relative;
+  margin: 20px;
+  margin-right: 130px;
+  width: 40px;
+  height: 28px;
+  z-index: 100;
+}
+
+#topnav_hamburger_icon span {
+  display: block;
+  position: absolute;
+  height: 1px;
+  width: 40px;
+  background: #000;
+  opacity: 1;
+  left: 0;
+  transform: rotate(0deg);
+  transition: 0.25s ease-in-out;
+}
+
+#topnav_hamburger_icon span:nth-child(1) {
+  top: 0px;
+  transform-origin: left top;
+}
+
+#topnav_hamburger_icon span:nth-child(2) {
+  top: 10px;
+}
+
+#topnav_hamburger_icon span:nth-child(3) {
+  top: 20px;
+  transform-origin: left bottom;
+}
+
+/****** mise en page du burger ouvert ******/
+#topnav_hamburger_icon.open span:nth-child(1) {
+  width: 72%;
+  transform: rotate(45deg);
+}
+
+#topnav_hamburger_icon.open span:nth-child(2) {
+  width: 0%;
+  opacity: 0;
+}
+
+#topnav_hamburger_icon.open span:nth-child(3) {
+  width: 72%;
+  transform: rotate(-45deg);
+}
+
+/****** ouverture du menu ******/
+#topnav_responsive_menu {
+  position: absolute;
+  right: 0;
+  left: 0;
+  top: 98px;
+  width: 100%;
+  height: 100vh;
+  transform: translate(0, -200%);
+  transition: transform 600ms ease-in-out;
+  background: #FFF5E9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#topnav_responsive_menu.open {
+  transform: none;
+  position: fixed;
+}
+
+/****** mise en page du menu ouvert ******/
+#topnav_responsive_menu ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #FFF5E9;
+}
+
+#topnav_responsive_menu li {
+  font-family: Roboto-Mono, monospace;
+  font-size: 45px;
+  color: #000000;
+  padding-bottom: 35px;
+}
+
+#topnav_responsive_menu a {
+  text-decoration: none;
+  color: #000000;
+}
+
+#topnav_responsive_menu a:hover {
+  text-shadow: 0px 0px 14px #FF5C00;
+}
+
+/****** mise en page des éléments visuels ******/
+#topnav_responsive_menu .decorative-element {
+  position: absolute;
+}
+
+.element1 {
+  top: 350px;
+  right: 300px;
+}
+
+.element2 {
+  top: 500px;
+  left: 80px;
+}
+
+.element3 {
+  top: 120px;
+  left: 300px;
+}
+
+.element4 {
+  top: 330px;
+  left: 200px;
+}
+
+.element5 {
+  top: 250px;
+  right: -20px;
+  width: 75px;
+  height: 75px;
+}
+
+.element6 {
+  bottom: -180px;
+  right: -220px;
+  width: 500px;
+  height: 500px;
+}
+
+.element7 {
+  top: 30px;
+  left: -50px;
+}
+
+.element8 {
+  top: 90px;
+  right: 300px;
+}
+
 @media (max-width: 768px) {
   .section_oscar {
     display: flex;
@@ -111,6 +289,12 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   .banner-logo img {
     width: 80%;
   }
+  .topnav_link {
+    margin-left: 25%;
+  }
+  #topnav_hamburger_icon {
+    margin-right: 50px;
+  }
 }
 @media (max-width: 480px) {
   .section_oscar {
@@ -125,6 +309,9 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
     display: none;
   }
   .banner-video {
+    display: none;
+  }
+  .topnav_link {
     display: none;
   }
 }/*# sourceMappingURL=theme.css.map */
