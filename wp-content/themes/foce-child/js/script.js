@@ -24,13 +24,11 @@ window.addEventListener('scroll', () => {
   const scrollY = window.scrollY;
   const sectionTop = placeSection.offsetTop;
 
-  // Distance scrollée depuis le début de la section
-  let progress = scrollY - sectionTop;
+  let progress = scrollY - sectionTop; // Distance scrollée depuis le début de la section
 
   if (progress < 0) progress = 0;
 
-  // Limite max de déplacement
-  const maxMove = 300;
+  const maxMove = 300; // Limite max de déplacement
   const translateX = Math.min(progress * 0.2, maxMove);
 
   bigCloud.style.transform = `translateX(-${translateX}px)`;
@@ -38,19 +36,21 @@ window.addEventListener('scroll', () => {
 });
 
 // menu dynamisé //
+const menuLinks = document.querySelectorAll('#topnav_responsive_menu a');
+const menu = document.getElementById("topnav_responsive_menu");
+const icon = document.getElementById("topnav_hamburger_icon");
+
 function showResponsiveMenu() {
-  var menu = document.getElementById("topnav_responsive_menu");
-  var icon = document.getElementById("topnav_hamburger_icon");
-  var root = document.getElementById("root");
-  if (menu.className === "") {
-    menu.className = "open";
-    icon.className = "open";
-    root.style.overflowY = "hidden";
-  } else {
-    menu.className = "";                    
-    icon.className = "";
-    root.style.overflowY = "";
-  }
+  menu.classList.toggle("open");
+  icon.classList.toggle("open");
 }
+
+menuLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    menu.classList.remove('open');
+    icon.classList.remove('open');
+  });
+});
+
 
 

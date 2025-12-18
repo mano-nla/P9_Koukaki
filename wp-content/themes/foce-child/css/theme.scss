@@ -21,26 +21,27 @@
 
 //intégration de la vidéo dans le banner //
 
-.banner-video {
-    z-index: 0;
-    position: absolute;
-    top: 0; 
-    left: 0; 
-    width: 100%; 
-    height: 100%; 
-    object-fit: cover;
-}
+.banner {
+    &-video {
+        z-index: 0;
+        position: absolute;
+        top: 0; 
+        left: 0; 
+        width: 100%; 
+        height: 100%; 
+        object-fit: cover;
+    }
+    &-logo {
+        z-index: 1;
+        display: flex;
+        justify-content: center;   
+        position: sticky;
+        top: 50px;
 
-.banner-logo {
-    z-index: 1;
-    display: flex;
-    justify-content: center;   
-    position: sticky;
-    top: 50px;
-}
-
-.banner-logo img {
-    width: 100%;
+        & img {
+            width: 100%;
+        }
+    } 
 }
 
 // modification des fleurs dans le footer //
@@ -79,7 +80,6 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
     &-slide img {
         width: 100%;
     }
-
 }
 
 // préparation animation de la section Lieu //
@@ -116,16 +116,16 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
     align-items: center;
     justify-content: space-between;
     width: 100%;
-}
-.topnav_link {
-  color: #000000;
-  font-weight: 600;
-  font-size: 21.5px;
-  text-decoration: none;
-  margin-left: 35%;
-}
-.topnav_link:hover {
-  color: #000000;   
+    &_link {
+        color: #000000;
+        font-weight: 600;
+        font-size: 21.5px;
+        text-decoration: none;
+        margin-left: 35%;
+        &:hover {
+            color: #000000; 
+        }
+    }
 }
 
 /****** mise en page du bouton burger ******/
@@ -137,42 +137,44 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
     width: 40px;
     height: 28px;
     z-index: 100;
-}
-#topnav_hamburger_icon span {
-    display: block;
-    position: absolute;
-    height: 1px;
-    width: 40px;
-    background: #000;
-    opacity: 1;
-    left: 0;
-    transform: rotate(0deg);
-    transition: 0.25s ease-in-out;
-}
-#topnav_hamburger_icon span:nth-child(1) {
-    top: 0px;
-    transform-origin: left top;
-}
-#topnav_hamburger_icon span:nth-child(2) {
-    top: 10px;
-}
-#topnav_hamburger_icon span:nth-child(3) {
-    top: 20px;
-    transform-origin: left bottom;
+    & span {
+        display: block;
+        position: absolute;
+        height: 1px;
+        width: 40px;
+        background: #000;
+        opacity: 1;
+        left: 0;
+        transform: rotate(0deg);
+        transition: 0.25s ease-in-out;
+        &:nth-child(1) {
+            top: 0px;
+            transform-origin: left top;
+        }
+        &:nth-child(2) {
+            top: 10px;
+        }
+        &:nth-child(3) {
+            top: 20px;
+            transform-origin: left bottom;
+        }
+    }
 }
 
 /****** mise en page du burger ouvert ******/
-#topnav_hamburger_icon.open span:nth-child(1) {
+#topnav_hamburger_icon.open {
+    & span:nth-child(1) {
     width: 72%;
     transform: rotate(45deg);
-}
-#topnav_hamburger_icon.open span:nth-child(2) {
+    }
+    & span:nth-child(2) {
     width: 0%;
     opacity: 0;
-}
-#topnav_hamburger_icon.open span:nth-child(3) {
+    }
+    & span:nth-child(3) {
     width: 72%;
     transform: rotate(-45deg);
+    }
 }
 
 /****** ouverture du menu ******/
@@ -189,38 +191,38 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
     display: flex;
     flex-direction: column;
     align-items: center;
-
-}
-#topnav_responsive_menu.open {
-    transform: none;
-    position: fixed;
+    &.open {
+        transform: none;
+        position: fixed;
+    }
 }
 
 /****** mise en page du menu ouvert ******/
-#topnav_responsive_menu ul {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    list-style :none;
-    margin: 0;
-    padding: 0;
-    background: #FFF5E9;
+#topnav_responsive_menu {
+    & ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        list-style :none;
+        margin: 0;
+        padding: 0;
+        background: #FFF5E9;
+    }
+    & li {
+        font-family: Roboto-Mono, monospace;
+        font-size: 45px;    
+        color: #000000;
+        padding-bottom: 35px;
+    }
+    & a {
+        text-decoration: none;
+        color: #000000;
+        &:hover {
+            text-shadow: 0px 0px 14px #FF5C00;
+ 
+        }
+    }
 }
-#topnav_responsive_menu li {
-    font-family: Roboto-Mono, monospace;
-    font-size: 45px;    
-    color: #000000;
-    padding-bottom: 35px;
-}
-#topnav_responsive_menu a {
-    text-decoration: none;
-    color: #000000;
-}
-
-#topnav_responsive_menu a:hover {
-    text-shadow: 0px 0px 14px #FF5C00;
-}
-
 /****** mise en page des éléments visuels ******/
 #topnav_responsive_menu .decorative-element {
     position: absolute;
@@ -277,19 +279,24 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
             display: none;
         }
     }
-    
-    .banner-video {
+    .banner-video, .decorative-element, .place-big-cloud, .place-little-cloud, #studio h2::before {
         display: none;
     }
-
     .banner-logo img {
-    width: 80%;
-}
+        width: 80%;
+    }
     .topnav_link {
         margin-left: 25%;
     }
     #topnav_hamburger_icon {
         margin-right: 50px;
+    }
+    #topnav_responsive_menu {
+        max-width: 100vw;
+    }
+    .swiper {
+        width: 60%;
+        height : 350px;
     }
 }
 
@@ -304,14 +311,17 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
         &--flower1, &--flower2 { 
             display: none;
         }
-
     }
-
-    .banner-video {
+    .banner-video, .topnav_link {
         display: none;
     }
-
-    .topnav_link {
-        display: none;
+    #topnav_responsive_menu {
+        max-width: 100vw;
+    }
+    #topnav_responsive_menu li {
+        font-size: 30px; 
+    }    
+    h2 {
+        padding: 42px 20px;
     }
 }

@@ -29,7 +29,6 @@
   -o-object-fit: cover;
      object-fit: cover;
 }
-
 .banner-logo {
   z-index: 1;
   display: flex;
@@ -37,7 +36,6 @@
   position: sticky;
   top: 50px;
 }
-
 .banner-logo img {
   width: 100%;
 }
@@ -105,7 +103,6 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   justify-content: space-between;
   width: 100%;
 }
-
 .topnav_link {
   color: #000000;
   font-weight: 600;
@@ -113,7 +110,6 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   text-decoration: none;
   margin-left: 35%;
 }
-
 .topnav_link:hover {
   color: #000000;
 }
@@ -128,7 +124,6 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   height: 28px;
   z-index: 100;
 }
-
 #topnav_hamburger_icon span {
   display: block;
   position: absolute;
@@ -140,16 +135,13 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   transform: rotate(0deg);
   transition: 0.25s ease-in-out;
 }
-
 #topnav_hamburger_icon span:nth-child(1) {
   top: 0px;
   transform-origin: left top;
 }
-
 #topnav_hamburger_icon span:nth-child(2) {
   top: 10px;
 }
-
 #topnav_hamburger_icon span:nth-child(3) {
   top: 20px;
   transform-origin: left bottom;
@@ -160,12 +152,10 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   width: 72%;
   transform: rotate(45deg);
 }
-
 #topnav_hamburger_icon.open span:nth-child(2) {
   width: 0%;
   opacity: 0;
 }
-
 #topnav_hamburger_icon.open span:nth-child(3) {
   width: 72%;
   transform: rotate(-45deg);
@@ -186,7 +176,6 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   flex-direction: column;
   align-items: center;
 }
-
 #topnav_responsive_menu.open {
   transform: none;
   position: fixed;
@@ -202,19 +191,16 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   padding: 0;
   background: #FFF5E9;
 }
-
 #topnav_responsive_menu li {
   font-family: Roboto-Mono, monospace;
   font-size: 45px;
   color: #000000;
   padding-bottom: 35px;
 }
-
 #topnav_responsive_menu a {
   text-decoration: none;
   color: #000000;
 }
-
 #topnav_responsive_menu a:hover {
   text-shadow: 0px 0px 14px #FF5C00;
 }
@@ -283,7 +269,7 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   .section_oscar--flower1, .section_oscar--flower2 {
     display: none;
   }
-  .banner-video {
+  .banner-video, .decorative-element, .place-big-cloud, .place-little-cloud, #studio h2::before {
     display: none;
   }
   .banner-logo img {
@@ -294,6 +280,13 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   }
   #topnav_hamburger_icon {
     margin-right: 50px;
+  }
+  #topnav_responsive_menu {
+    max-width: 100vw;
+  }
+  .swiper {
+    width: 60%;
+    height: 350px;
   }
 }
 @media (max-width: 480px) {
@@ -308,10 +301,16 @@ footer#colophon.site-footer.section--fade-in-up::after, footer#colophon.site-foo
   .section_oscar--flower1, .section_oscar--flower2 {
     display: none;
   }
-  .banner-video {
+  .banner-video, .topnav_link {
     display: none;
   }
-  .topnav_link {
-    display: none;
+  #topnav_responsive_menu {
+    max-width: 100vw;
+  }
+  #topnav_responsive_menu li {
+    font-size: 30px;
+  }
+  h2 {
+    padding: 42px 20px;
   }
 }/*# sourceMappingURL=theme.css.map */

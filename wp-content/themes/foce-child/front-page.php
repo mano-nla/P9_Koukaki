@@ -10,7 +10,7 @@ get_header();
                     <img class="section--fade-in-up" src="<?php echo get_template_directory_uri() . '/assets/images/logo.png'; ?> " alt="logo Fleurs d'oranger & chats errants">
                 </div>
         </section>
-        <section id="#story" class="story section--fade-in-up">
+        <section id="story" class="story section--fade-in-up">
             <h2>
                 <div class="title-origin">L'histoire</div>
             </h2>
